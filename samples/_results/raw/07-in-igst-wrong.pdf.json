@@ -1,0 +1,148 @@
+{
+  "document_type": "invoice",
+  "vendor_name": {
+    "value": "KONKAN OFFICE SYSTEMS PVT LTD",
+    "confidence": 0.99,
+    "source": "KONKAN OFFICE SYSTEMS PVT LTD"
+  },
+  "invoice_number": {
+    "value": "KOS/1187",
+    "confidence": 0.99,
+    "source": "Invoice No. KOS/1187"
+  },
+  "invoice_date": {
+    "value": "21/11/2026",
+    "confidence": 0.99,
+    "source": "Date 21/11/2026"
+  },
+  "total": {
+    "value": 129092,
+    "confidence": 0.99,
+    "source": "Total ₹1,29,092.00"
+  },
+  "line_items": [
+    {
+      "description": "Multifunction printer A3 (MFP-4520)",
+      "confidence": 0.98,
+      "amount": 97000,
+      "quantity": 2,
+      "unit_price": 48500.029
+    },
+    {
+      "description": "Annual maintenance contract",
+      "confidence": 0.98,
+      "amount": 12400,
+      "quantity": 2,
+      "unit_price": 6200
+    }
+  ],
+  "flags": [],
+  "amount_paid": {
+    "value": null,
+    "confidence": 1
+  },
+  "balance_due": {
+    "value": null,
+    "confidence": 1
+  },
+  "bank_account_name": {
+    "value": null,
+    "confidence": 1
+  },
+  "bank_account_number": {
+    "value": "50200011223344",
+    "confidence": 0.98,
+    "source": "A/c 50200011223344"
+  },
+  "bank_iban": {
+    "value": null,
+    "confidence": 1
+  },
+  "bank_routing_code": {
+    "value": "HDFC0000555",
+    "confidence": 0.98,
+    "source": "IFSC HDFC0000555"
+  },
+  "bank_swift": {
+    "value": null,
+    "confidence": 1
+  },
+  "bill_to_address": {
+    "value": "Accounts Department, Shivaji Nagar, Pune 411005",
+    "confidence": 0.98,
+    "source": "Accounts Department, Shivaji Nagar, Pune 411005"
+  },
+  "bill_to_name": {
+    "value": "Riverside Municipal Corporation",
+    "confidence": 0.99,
+    "source": "Riverside Municipal Corporation"
+  },
+  "bill_to_tax_id": {
+    "value": "27AAACR5055K1Z7",
+    "confidence": 0.98,
+    "source": "GSTIN: 27AAACR5055K1Z7"
+  },
+  "currency": {
+    "value": "INR",
+    "confidence": 0.9,
+    "source": "₹48,500.00"
+  },
+  "discount": {
+    "value": null,
+    "confidence": 1
+  },
+  "due_date": {
+    "value": "21/12/2026",
+    "confidence": 0.99,
+    "source": "Due 21/12/2026"
+  },
+  "payment_terms": {
+    "value": null,
+    "confidence": 1
+  },
+  "po_number": {
+    "value": null,
+    "confidence": 1
+  },
+  "shipping": {
+    "value": null,
+    "confidence": 1
+  },
+  "subtotal": {
+    "value": 109400,
+    "confidence": 0.99,
+    "source": "Taxable value ₹1,09,400.00"
+  },
+  "tax_lines": [
+    {
+      "label": "IGST @ 18%",
+      "confidence": 0.98,
+      "amount": 19692,
+      "rate": 18
+    }
+  ],
+  "tax_total": {
+    "value": 19692,
+    "confidence": 0.98,
+    "source": "IGST @ 18% ₹19,692.00"
+  },
+  "vendor_address": {
+    "value": "2nd Floor, Saki Vihar Road, Andheri East, Mumbai 400072",
+    "confidence": 0.98,
+    "source": "2nd Floor, Saki Vihar Road, Andheri East, Mumbai 400072"
+  },
+  "vendor_email": {
+    "value": "support@konkan-office.example",
+    "confidence": 0.98,
+    "source": "support@konkan-office.example"
+  },
+  "vendor_phone": {
+    "value": null,
+    "confidence": 1
+  },
+  "vendor_tax_id": {
+    "value": "27AADCS0472N1Z5",
+    "confidence": 0.98,
+    "source": "GSTIN: 27AADCS0472N1Z5"
+  }
+}

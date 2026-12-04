@@ -1,0 +1,79 @@
+[
+  {
+    "file": "01-uk-clean.pdf",
+    "title": "Clean UK invoice",
+    "region": "UK",
+    "description": "Typed PDF, everything adds up",
+    "order": 1
+  },
+  {
+    "file": "02-uk-duplicate-reminder.pdf",
+    "title": "Re-sent duplicate",
+    "region": "UK",
+    "description": "Same invoice as #1, re-sent as a reminder with the number re-typed",
+    "order": 2
+  },
+  {
+    "file": "03-uk-scan-bad-maths.jpg",
+    "title": "Skewed scan, totals wrong",
+    "region": "UK",
+    "description": "Photo-quality scan; subtotal printed as 1,810 but lines add to 1,180",
+    "order": 3
+  },
+  {
+    "file": "04-us-ambiguous-dates.pdf",
+    "title": "US invoice, ambiguous dates",
+    "region": "US",
+    "description": "03/04/2026: March 4 or 3 April? Read the US way, but flagged",
+    "order": 4
+  },
+  {
+    "file": "05-us-handwritten-total.jpg",
+    "title": "Handwritten total change",
+    "region": "US",
+    "description": "Printed total crossed out and a higher figure written in by hand",
+    "order": 5
+  },
+  {
+    "file": "06-in-gst-clean.pdf",
+    "title": "India GST, intra-state",
+    "region": "IN",
+    "description": "CGST 9% + SGST 9%, valid GSTINs, both in Maharashtra",
+    "order": 6
+  },
+  {
+    "file": "07-in-igst-wrong.pdf",
+    "title": "India GST errors",
+    "region": "IN",
+    "description": "IGST charged on a Maharashtra-to-Maharashtra supply, and a mistyped GSTIN",
+    "order": 7
+  },
+  {
+    "file": "08-uk-bank-changed.pdf",
+    "title": "Changed bank details",
+    "region": "UK",
+    "description": "Known supplier, new invoice, but asks for payment to a new account",
+    "order": 8
+  },
+  {
+    "file": "09-uk-credit-note.pdf",
+    "title": "Credit note",
+    "region": "UK",
+    "description": "Looks like an invoice but nothing is owed",
+    "order": 9
+  },
+  {
+    "file": "10-uk-multipage-mixed-vat.pdf",
+    "title": "Multi-page, mixed VAT",
+    "region": "UK",
+    "description": "27 lines over 2 pages; food zero-rated, services at 20%",
+    "order": 10
+  },
+  {
+    "file": "11-uk-faded-fax-no-number.jpg",
+    "title": "Faded fax, no number",
+    "region": "UK",
+    "description": "Low-contrast fax, no invoice number, VAT charged without a VAT number",
+    "order": 11
+  }
+]

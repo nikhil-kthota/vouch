@@ -1,0 +1,93 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Type: Bricolage Grotesque for headings, Familjen Grotesk for body, JetBrains Mono for codes. */
+:root {
+  --font-display: "Bricolage Grotesque", system-ui, sans-serif;
+  --font-body: "Familjen Grotesk", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+  --display-zoom: 0.78;
+}
+/* Heading sizes in the markup were set for a condensed serif; this keeps Bricolage at the intended width. */
+h1, h2, h3, .font-display { zoom: var(--display-zoom); }
+/* Familjen has a small x-height; render it about 10% larger everywhere without changing every size class. */
+body { font-size-adjust: 0.55; }
+h1, h2, h3, .font-display, .font-mono, code, pre { font-size-adjust: none; }
+
+
+@layer base {
+  :root { color-scheme: light; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    @apply bg-paper text-grape font-sans antialiased;
+    font-feature-settings: 'ss01', 'cv11';
+  }
+  ::selection { background: #C2F8CB; color: #2A0157; }
+  h1, h2, h3 { @apply font-display font-normal tracking-tight; }
+  :focus-visible { outline: 2px solid #5603AD; outline-offset: 2px; }
+  input, select, textarea, button { font: inherit; color: inherit; }
+  .num { font-variant-numeric: tabular-nums lining-nums; }
+}
+
+@layer components {
+  .label { @apply text-[11px] font-semibold uppercase tracking-label text-lilac; }
+  .rule { @apply border-t border-grape/90; }
+  .hair { @apply border-mist; }
+
+  /* Buttons: square, solid, no gradients. */
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 h-11 px-5 text-[14px] font-semibold tracking-[0.01em]
+           border border-grape transition-[background,color,transform] duration-150 select-none whitespace-nowrap
+           disabled:opacity-40 disabled:pointer-events-none active:translate-y-px;
+  }
+  .btn-primary { @apply bg-grape text-paper hover:bg-grape-dark; }
+  .btn-secondary { @apply bg-transparent text-grape hover:bg-mist; }
+  .btn-ghost { @apply border-transparent bg-transparent text-grape hover:bg-mist/70; }
+  .btn-ok { @apply bg-ok border-ok text-white hover:bg-[#17583A]; }
+  .btn-stop { @apply bg-transparent border-stop text-stop hover:bg-stop-bg; }
+  .btn-sm { @apply h-9 px-3.5 text-[13px]; }
+  .btn-xs { @apply h-7 px-2.5 text-[12px] font-medium; }
+
+  .input {
+    @apply w-full h-10 px-3 bg-white/70 border border-grape/25 text-ink placeholder:text-lilac/70
+           transition-colors hover:border-grape/50 focus:border-grape focus:bg-white focus:outline-none;
+  }
+  .input-flagged { @apply border-warn bg-warn-bg/60; }
+  .input-stop { @apply border-stop bg-stop-bg/60; }
+
+  .card { @apply bg-white/60 border border-grape/15; }
+
+  /* Underline that draws in on hover, in the accent mint. */
+  .link-draw { @apply relative; }
+  .link-draw::after {
+    content: ''; @apply absolute left-0 right-0 -bottom-0.5 h-[3px] bg-mist origin-left scale-x-0 transition-transform duration-300 ease-out;
+  }
+  .link-draw:hover::after, .link-draw[aria-current='page']::after { @apply scale-x-100; }
+
+  .marker { box-shadow: inset 0 -0.42em 0 #C2F8CB; }
+
+  .ledger-lines {
+    background-image: repeating-linear-gradient(to bottom, transparent 0, transparent 31px, rgba(86, 3, 173, 0.07) 31px, rgba(86, 3, 173, 0.07) 32px);
+  }
+}
+
+/* Thin, square scrollbars. */
+* { scrollbar-width: thin; scrollbar-color: #8367C7 transparent; }
+::-webkit-scrollbar { width: 8px; height: 8px; }
+::-webkit-scrollbar-thumb { background: #B3E9C7; }
+::-webkit-scrollbar-thumb:hover { background: #8367C7; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.001ms !important; transition-duration: 0.001ms !important; }
+}
+
+@keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+
+.no-scrollbar { scrollbar-width: none; }
+.no-scrollbar::-webkit-scrollbar { display: none; }
+
+/* Landing: scrolling column inside the frame */
+.frame-scroll { scrollbar-width: thin; scrollbar-color: #5603AD transparent; }
+.frame-scroll::-webkit-scrollbar { width: 6px; }
+.frame-scroll::-webkit-scrollbar-thumb { background: #5603AD; }

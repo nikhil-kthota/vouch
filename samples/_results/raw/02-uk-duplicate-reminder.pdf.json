@@ -1,0 +1,185 @@
+{
+  "document_type": "invoice",
+  "vendor_name": {
+    "value": "NORTHGATE STATIONERY LIMITED",
+    "confidence": 0.98,
+    "source": "NORTHGATE STATIONERY LIMITED"
+  },
+  "invoice_number": {
+    "value": "NS/1042",
+    "confidence": 0.98,
+    "source": "Invoice No. NS/1042"
+  },
+  "invoice_date": {
+    "value": "20/11/2026",
+    "confidence": 0.98,
+    "source": "Invoice date 20/11/2026"
+  },
+  "total": {
+    "value": 545.64,
+    "confidence": 0.98,
+    "source": "Total due (GBP) £545.64"
+  },
+  "line_items": [
+    {
+      "description": "A4 copier paper, 5 ream box",
+      "confidence": 0.98,
+      "amount": 245,
+      "quantity": 10,
+      "source": "A4 copier paper, 5 ream box 10 £24.50 20% £245.00",
+      "tax_rate": 20,
+      "unit_price": 24.5
+    },
+    {
+      "description": "Toner cartridge, black (TN-247)",
+      "confidence": 0.98,
+      "amount": 124.5,
+      "quantity": 2,
+      "source": "Toner cartridge, black (TN-247) 2 £62.25 20% £124.50",
+      "tax_rate": 20,
+      "unit_price": 62.25
+    },
+    {
+      "description": "Archive boxes, pack of 10",
+      "confidence": 0.98,
+      "amount": 54,
+      "quantity": 3,
+      "source": "Archive boxes, pack of 10 3 £18.00 20% £54.00",
+      "tax_rate": 20,
+      "unit_price": 18
+    },
+    {
+      "description": "Whiteboard markers, assorted (12)",
+      "confidence": 0.98,
+      "amount": 31.2,
+      "quantity": 4,
+      "source": "Whiteboard markers, assorted (12) 4 £7.80 20% £31.20",
+      "tax_rate": 20,
+      "unit_price": 7.8
+    }
+  ],
+  "flags": [
+    {
+      "type": "copy_marking",
+      "note": "REMINDER COPY"
+    }
+  ],
+  "amount_paid": {
+    "value": null,
+    "confidence": 1,
+    "source": null
+  },
+  "balance_due": {
+    "value": null,
+    "confidence": 1,
+    "source": null
+  },
+  "bank_account_name": {
+    "value": "Northgate Stationery Ltd",
+    "confidence": 0.98,
+    "source": "Account name: Northgate Stationery Ltd"
+  },
+  "bank_account_number": {
+    "value": "41728835",
+    "confidence": 0.98,
+    "source": "Account: 41728835"
+  },
+  "bank_iban": {
+    "value": null,
+    "confidence": 1,
+    "source": null
+  },
+  "bank_routing_code": {
+    "value": "30-94-57",
+    "confidence": 0.98,
+    "source": "Sort code: 30-94-57"
+  },
+  "bank_swift": {
+    "value": null,
+    "confidence": 1,
+    "source": null
+  },
+  "bill_to_address": {
+    "value": "Finance Department, Accounts Payable, 1 Civic Square, Riverside RV1 2CC",
+    "confidence": 0.98,
+    "source": "Finance Department, Accounts Payable\n1 Civic Square, Riverside RV1 2CC"
+  },
+  "bill_to_name": {
+    "value": "Riverside City Council",
+    "confidence": 0.98,
+    "source": "Riverside City Council"
+  },
+  "bill_to_tax_id": {
+    "value": null,
+    "confidence": 1,
+    "source": null
+  },
+  "currency": {
+    "value": "GBP",
+    "confidence": 0.98,
+    "source": "Total due (GBP)"
+  },
+  "discount": {
+    "value": null,
+    "confidence": 1,
+    "source": null
+  },
+  "due_date": {
+    "value": "20/12/2026",
+    "confidence": 0.98,
+    "source": "Due date 20/12/2026"
+  },
+  "payment_terms": {
+    "value": "30 days net",
+    "confidence": 0.98,
+    "source": "Terms: 30 days net"
+  },
+  "po_number": {
+    "value": "PO-77812",
+    "confidence": 0.98,
+    "source": "PO number PO-77812"
+  },
+  "shipping": {
+    "value": null,
+    "confidence": 1,
+    "source": null
+  },
+  "subtotal": {
+    "value": 454.7,
+    "confidence": 0.98,
+    "source": "Subtotal £454.70"
+  },
+  "tax_lines": [
+    {
+      "label": "VAT @ 20%",
+      "confidence": 0.98,
+      "amount": 90.94,
+      "rate": 20
+    }
+  ],
+  "tax_total": {
+    "value": 90.94,
+    "confidence": 0.98,
+    "source": "VAT @ 20% £90.94"
+  },
+  "vendor_address": {
+    "value": "14 Mill Lane, Leeds LS1 4AB",
+    "confidence": 0.98,
+    "source": "14 Mill Lane, Leeds LS1 4AB"
+  },
+  "vendor_email": {
+    "value": "accounts@northgate-stationery.example",
+    "confidence": 0.98,
+    "source": "accounts@northgate-stationery.example"
+  },
+  "vendor_phone": {
+    "value": null,
+    "confidence": 1,
+    "source": null
+  },
+  "vendor_tax_id": {
+    "value": "GB 999 9999 73",
+    "confidence": 0.98,
+    "source": "VAT Reg No: GB 999 9999 73"
+  }
+}

@@ -1,0 +1,375 @@
+{
+  "document_type": "invoice",
+  "vendor_name": {
+    "value": "Brightwater Catering Ltd",
+    "confidence": 0.99,
+    "source": "Brightwater Catering Ltd"
+  },
+  "invoice_number": {
+    "value": "BWC-2026-1189",
+    "confidence": 0.99,
+    "source": "Invoice BWC-2026-1189"
+  },
+  "invoice_date": {
+    "value": "30 November 2026",
+    "confidence": 0.99,
+    "source": "Tax point 30 November 2026"
+  },
+  "total": {
+    "value": 902.13,
+    "confidence": 0.99,
+    "source": "Amount payable £902.13"
+  },
+  "line_items": [
+    {
+      "description": "Planning cttee 3 Nov: Sandwich platter (serves 10)",
+      "confidence": 0.99,
+      "amount": 64,
+      "quantity": 2,
+      "source": "Planning cttee 3 Nov: Sandwich platter (serves 10) 2 £32.00 0% £64.00",
+      "tax_rate": 0,
+      "unit_price": 32
+    },
+    {
+      "description": "Planning cttee 3 Nov: Fruit platter",
+      "confidence": 0.99,
+      "amount": 48,
+      "quantity": 2,
+      "source": "Planning cttee 3 Nov: Fruit platter 2 £24.00 0% £48.00",
+      "tax_rate": 0,
+      "unit_price": 24
+    },
+    {
+      "description": "Planning cttee 3 Nov: Hot drinks service per head",
+      "confidence": 0.99,
+      "amount": 4.2,
+      "quantity": 2,
+      "source": "Planning cttee 3 Nov: Hot drinks service per head 2 £2.10 20% £4.20",
+      "tax_rate": 20,
+      "unit_price": 2.1
+    },
+    {
+      "description": "Planning cttee 3 Nov: Bottled water 500ml",
+      "confidence": 0.99,
+      "amount": 0.65,
+      "quantity": 1,
+      "source": "Planning cttee 3 Nov: Bottled water 500ml 1 £0.65 0% £0.65",
+      "tax_rate": 0,
+      "unit_price": 0.65
+    },
+    {
+      "description": "Planning cttee 3 Nov: Canned soft drinks",
+      "confidence": 0.99,
+      "amount": 0.95,
+      "quantity": 1,
+      "source": "Planning cttee 3 Nov: Canned soft drinks 1 £0.95 20% £0.95",
+      "tax_rate": 20,
+      "unit_price": 0.95
+    },
+    {
+      "description": "Planning cttee 3 Nov: Pastries assortment (dozen)",
+      "confidence": 0.99,
+      "amount": 15.5,
+      "quantity": 1,
+      "source": "Planning cttee 3 Nov: Pastries assortment (dozen) 1 £15.50 0% £15.50",
+      "tax_rate": 0,
+      "unit_price": 15.5
+    },
+    {
+      "description": "Planning cttee 3 Nov: Staff service per hour",
+      "confidence": 0.99,
+      "amount": 36,
+      "quantity": 2,
+      "source": "Planning cttee 3 Nov: Staff service per hour 2 £18.00 20% £36.00",
+      "tax_rate": 20,
+      "unit_price": 18
+    },
+    {
+      "description": "Planning cttee 3 Nov: Crockery hire per head",
+      "confidence": 0.99,
+      "amount": 4.8,
+      "quantity": 6,
+      "source": "Planning cttee 3 Nov: Crockery hire per head 6 £0.80 20% £4.80",
+      "tax_rate": 20,
+      "unit_price": 0.8
+    },
+    {
+      "description": "Planning cttee 3 Nov: Delivery and setup",
+      "confidence": 0.99,
+      "amount": 25,
+      "quantity": 1,
+      "source": "Planning cttee 3 Nov: Delivery and setup 1 £25.00 20% £25.00",
+      "tax_rate": 20,
+      "unit_price": 25
+    },
+    {
+      "description": "Full council 10 Nov: Sandwich platter (serves 10)",
+      "confidence": 0.99,
+      "amount": 96,
+      "quantity": 3,
+      "source": "Full council 10 Nov: Sandwich platter (serves 10) 3 £32.00 0% £96.00",
+      "tax_rate": 0,
+      "unit_price": 32
+    },
+    {
+      "description": "Full council 10 Nov: Fruit platter",
+      "confidence": 0.99,
+      "amount": 24,
+      "quantity": 1,
+      "source": "Full council 10 Nov: Fruit platter 1 £24.00 0% £24.00",
+      "tax_rate": 0,
+      "unit_price": 24
+    },
+    {
+      "description": "Full council 10 Nov: Hot drinks service per head",
+      "confidence": 0.99,
+      "amount": 25.2,
+      "quantity": 12,
+      "source": "Full council 10 Nov: Hot drinks service per head 12 £2.10 20% £25.20",
+      "tax_rate": 20,
+      "unit_price": 2.1
+    },
+    {
+      "description": "Full council 10 Nov: Bottled water 500ml",
+      "confidence": 0.99,
+      "amount": 7.8,
+      "quantity": 12,
+      "source": "Full council 10 Nov: Bottled water 500ml 12 £0.65 0% £7.80",
+      "tax_rate": 0,
+      "unit_price": 0.65
+    },
+    {
+      "description": "Full council 10 Nov: Canned soft drinks",
+      "confidence": 0.99,
+      "amount": 11.4,
+      "quantity": 12,
+      "source": "Full council 10 Nov: Canned soft drinks 12 £0.95 20% £11.40",
+      "tax_rate": 20,
+      "unit_price": 0.95
+    },
+    {
+      "description": "Full council 10 Nov: Pastries assortment (dozen)",
+      "confidence": 0.99,
+      "amount": 46.5,
+      "quantity": 3,
+      "source": "Full council 10 Nov: Pastries assortment (dozen) 3 £15.50 0% £46.50",
+      "tax_rate": 0,
+      "unit_price": 15.5
+    },
+    {
+      "description": "Full council 10 Nov: Staff service per hour",
+      "confidence": 0.99,
+      "amount": 36,
+      "quantity": 2,
+      "source": "Full council 10 Nov: Staff service per hour 2 £18.00 20% £36.00",
+      "tax_rate": 20,
+      "unit_price": 18
+    },
+    {
+      "description": "Full council 10 Nov: Crockery hire per head",
+      "confidence": 0.99,
+      "amount": 32,
+      "quantity": 40,
+      "source": "Full council 10 Nov: Crockery hire per head 40 £0.80 20% £32.00",
+      "tax_rate": 20,
+      "unit_price": 0.8
+    },
+    {
+      "description": "Full council 10 Nov: Delivery and setup",
+      "confidence": 0.99,
+      "amount": 50,
+      "quantity": 2,
+      "source": "Full council 10 Nov: Delivery and setup 2 £25.00 20% £50.00",
+      "tax_rate": 20,
+      "unit_price": 25
+    },
+    {
+      "description": "Budget workshop 17 Nov: Sandwich platter (serves 10)",
+      "confidence": 0.99,
+      "amount": 96,
+      "quantity": 3,
+      "source": "Budget workshop 17 Nov: Sandwich platter (serves 10) 3 £32.00 0% £96.00",
+      "tax_rate": 0,
+      "unit_price": 32
+    },
+    {
+      "description": "Budget workshop 17 Nov: Fruit platter",
+      "confidence": 0.99,
+      "amount": 48,
+      "quantity": 2,
+      "source": "Budget workshop 17 Nov: Fruit platter 2 £24.00 0% £48.00",
+      "tax_rate": 0,
+      "unit_price": 24
+    },
+    {
+      "description": "Budget workshop 17 Nov: Hot drinks service per head",
+      "confidence": 0.99,
+      "amount": 16.8,
+      "quantity": 8,
+      "source": "Budget workshop 17 Nov: Hot drinks service per head 8 £2.10 20% £16.80",
+      "tax_rate": 20,
+      "unit_price": 2.1
+    },
+    {
+      "description": "Budget workshop 17 Nov: Bottled water 500ml",
+      "confidence": 0.99,
+      "amount": 3.9,
+      "quantity": 6,
+      "source": "Budget workshop 17 Nov: Bottled water 500ml 6 £0.65 0% £3.90",
+      "tax_rate": 0,
+      "unit_price": 0.65
+    },
+    {
+      "description": "Budget workshop 17 Nov: Canned soft drinks",
+      "confidence": 0.99,
+      "amount": 1.9,
+      "quantity": 2,
+      "source": "Budget workshop 17 Nov: Canned soft drinks 2 £0.95 20% £1.90",
+      "tax_rate": 20,
+      "unit_price": 0.95
+    },
+    {
+      "description": "Budget workshop 17 Nov: Pastries assortment (dozen)",
+      "confidence": 0.99,
+      "amount": 31,
+      "quantity": 2,
+      "source": "Budget workshop 17 Nov: Pastries assortment (dozen) 2 £15.50 0% £31.00",
+      "tax_rate": 0,
+      "unit_price": 15.5
+    },
+    {
+      "description": "Budget workshop 17 Nov: Staff service per hour",
+      "confidence": 0.99,
+      "amount": 54,
+      "quantity": 3,
+      "source": "Budget workshop 17 Nov: Staff service per hour 3 £18.00 20% £54.00",
+      "tax_rate": 20,
+      "unit_price": 18
+    },
+    {
+      "description": "Budget workshop 17 Nov: Crockery hire per head",
+      "confidence": 0.99,
+      "amount": 2.4,
+      "quantity": 3,
+      "source": "Budget workshop 17 Nov: Crockery hire per head 3 £0.80 20% £2.40",
+      "tax_rate": 20,
+      "unit_price": 0.8
+    },
+    {
+      "description": "Budget workshop 17 Nov: Delivery and setup",
+      "confidence": 0.99,
+      "amount": 50,
+      "quantity": 2,
+      "source": "Budget workshop 17 Nov: Delivery and setup 2 £25.00 20% £50.00",
+      "tax_rate": 20,
+      "unit_price": 25
+    }
+  ],
+  "flags": [],
+  "amount_paid": {
+    "value": null,
+    "confidence": 1
+  },
+  "balance_due": {
+    "value": null,
+    "confidence": 1
+  },
+  "bank_account_name": {
+    "value": null,
+    "confidence": 1
+  },
+  "bank_account_number": {
+    "value": "31926819",
+    "confidence": 0.99,
+    "source": "Account 31926819"
+  },
+  "bank_iban": {
+    "value": null,
+    "confidence": 1
+  },
+  "bank_routing_code": {
+    "value": "60-16-13",
+    "confidence": 0.99,
+    "source": "Sort code 60-16-13"
+  },
+  "bank_swift": {
+    "value": null,
+    "confidence": 1
+  },
+  "bill_to_address": {
+    "value": "Finance Department, Accounts Payable, 1 Civic Square, Riverside RV1 2CC",
+    "confidence": 0.99,
+    "source": "Finance Department, Accounts Payable\n1 Civic Square, Riverside RV1 2CC"
+  },
+  "bill_to_name": {
+    "value": "Riverside City Council",
+    "confidence": 0.99,
+    "source": "Riverside City Council"
+  },
+  "bill_to_tax_id": {
+    "value": null,
+    "confidence": 1
+  },
+  "currency": {
+    "value": "GBP",
+    "confidence": 0.99,
+    "source": "£"
+  },
+  "discount": {
+    "value": null,
+    "confidence": 1
+  },
+  "due_date": {
+    "value": "30 December 2026",
+    "confidence": 0.99,
+    "source": "Due 30 December 2026"
+  },
+  "payment_terms": {
+    "value": null,
+    "confidence": 1
+  },
+  "po_number": {
+    "value": null,
+    "confidence": 1
+  },
+  "shipping": {
+    "value": null,
+    "confidence": 1
+  },
+  "subtotal": {
+    "value": 832,
+    "confidence": 0.99,
+    "source": "Net total £832.00"
+  },
+  "tax_lines": [
+    {
+      "label": "VAT @ 20% on standard",
+      "confidence": 0.99,
+      "amount": 70.13,
+      "rate": 20
+    }
+  ],
+  "tax_total": {
+    "value": 70.13,
+    "confidence": 0.99,
+    "source": "VAT @ 20% on standard £70.13"
+  },
+  "vendor_address": {
+    "value": "The Old Dairy, Brook Street, Riverside RV3 7DD",
+    "confidence": 0.99,
+    "source": "The Old Dairy, Brook Street, Riverside RV3 7DD"
+  },
+  "vendor_email": {
+    "value": null,
+    "confidence": 1
+  },
+  "vendor_phone": {
+    "value": null,
+    "confidence": 1
+  },
+  "vendor_tax_id": {
+    "value": "GB234567847",
+    "confidence": 0.99,
+    "source": "VAT Registration GB234567847"
+  }
+}

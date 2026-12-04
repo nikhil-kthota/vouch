@@ -1,0 +1,185 @@
+{
+  "document_type": "invoice",
+  "vendor_name": {
+    "value": "Ridgeway Auto Parts Inc",
+    "confidence": 0.98,
+    "source": "Ridgeway Auto Parts Inc"
+  },
+  "invoice_number": {
+    "value": "RAP-60714",
+    "confidence": 0.98,
+    "source": "Invoice No RAP-60714"
+  },
+  "invoice_date": {
+    "value": "Nov 12, 2026",
+    "confidence": 0.98,
+    "source": "Invoice Date Nov 12, 2026"
+  },
+  "total": {
+    "value": 1291.5,
+    "confidence": 0.9,
+    "source": "TOTAL $1,291.50"
+  },
+  "line_items": [
+    {
+      "description": "Brake pads, front (fleet vans)",
+      "confidence": 0.98,
+      "amount": 375.2,
+      "quantity": 8,
+      "source": "Brake pads, front (fleet vans) 8 $46.90 $375.20",
+      "tax_rate": null,
+      "unit_price": 46.9
+    },
+    {
+      "description": "Oil filter",
+      "confidence": 0.98,
+      "amount": 117,
+      "quantity": 12,
+      "source": "Oil filter 12 $9.75 $117.00",
+      "tax_rate": null,
+      "unit_price": 9.75
+    },
+    {
+      "description": "Wiper blades 22in",
+      "confidence": 0.98,
+      "amount": 142,
+      "quantity": 10,
+      "source": "Wiper blades 22in 10 $14.20 $142.00",
+      "tax_rate": null,
+      "unit_price": 14.2
+    },
+    {
+      "description": "Labor - fleet service",
+      "confidence": 0.98,
+      "amount": 570,
+      "quantity": 6,
+      "source": "Labor - fleet service 6 $95.00 $570.00",
+      "tax_rate": null,
+      "unit_price": 95
+    }
+  ],
+  "flags": [
+    {
+      "type": "handwritten_changes",
+      "note": "Total $1,291.50 is crossed out and modified by hand to $1,441.50 with note incl. rush fee - DM"
+    }
+  ],
+  "amount_paid": {
+    "value": null,
+    "confidence": 1,
+    "source": null
+  },
+  "balance_due": {
+    "value": null,
+    "confidence": 1,
+    "source": null
+  },
+  "bank_account_name": {
+    "value": "Ridgeway Auto Parts Inc",
+    "confidence": 0.95,
+    "source": "Remit to: Ridgeway Auto Parts Inc"
+  },
+  "bank_account_number": {
+    "value": "0098812231",
+    "confidence": 0.98,
+    "source": "Account 0098812231"
+  },
+  "bank_iban": {
+    "value": null,
+    "confidence": 1,
+    "source": null
+  },
+  "bank_routing_code": {
+    "value": "044000037",
+    "confidence": 0.98,
+    "source": "Routing 044000037"
+  },
+  "bank_swift": {
+    "value": null,
+    "confidence": 1,
+    "source": null
+  },
+  "bill_to_address": {
+    "value": "Department of Finance, Accounts Payable 200 Main Street, Lakeside, TX 78701",
+    "confidence": 0.95,
+    "source": "Department of Finance, Accounts Payable\n200 Main Street, Lakeside, TX 78701"
+  },
+  "bill_to_name": {
+    "value": "City of Lakeside",
+    "confidence": 0.98,
+    "source": "City of Lakeside"
+  },
+  "bill_to_tax_id": {
+    "value": null,
+    "confidence": 1,
+    "source": null
+  },
+  "currency": {
+    "value": "USD",
+    "confidence": 0.9,
+    "source": "$375.20"
+  },
+  "discount": {
+    "value": null,
+    "confidence": 1,
+    "source": null
+  },
+  "due_date": {
+    "value": "Dec 12, 2026",
+    "confidence": 0.98,
+    "source": "Due Date Dec 12, 2026"
+  },
+  "payment_terms": {
+    "value": null,
+    "confidence": 1,
+    "source": null
+  },
+  "po_number": {
+    "value": null,
+    "confidence": 1,
+    "source": null
+  },
+  "shipping": {
+    "value": null,
+    "confidence": 1,
+    "source": null
+  },
+  "subtotal": {
+    "value": 1204.2,
+    "confidence": 0.98,
+    "source": "Subtotal $1,204.20"
+  },
+  "tax_lines": [
+    {
+      "label": "Sales Tax 7.25%",
+      "confidence": 0.98,
+      "amount": 87.3,
+      "rate": 7.25
+    }
+  ],
+  "tax_total": {
+    "value": 87.3,
+    "confidence": 0.98,
+    "source": "Sales Tax 7.25% $87.30"
+  },
+  "vendor_address": {
+    "value": "88 Commerce Pkwy, Dayton, OH 45402",
+    "confidence": 0.95,
+    "source": "88 Commerce Pkwy, Dayton, OH 45402"
+  },
+  "vendor_email": {
+    "value": null,
+    "confidence": 1,
+    "source": null
+  },
+  "vendor_phone": {
+    "value": null,
+    "confidence": 1,
+    "source": null
+  },
+  "vendor_tax_id": {
+    "value": "46-7788123",
+    "confidence": 0.95,
+    "source": "EIN 46-7788123"
+  }
+}

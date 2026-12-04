@@ -1,0 +1,176 @@
+{
+  "document_type": "invoice",
+  "vendor_name": {
+    "value": "Oakfield Grounds & Gardens",
+    "confidence": 0.95,
+    "source": "Oakfield Grounds & Gardens"
+  },
+  "invoice_number": {
+    "value": null,
+    "confidence": 1,
+    "source": null
+  },
+  "invoice_date": {
+    "value": "02/10/24",
+    "confidence": 0.8,
+    "source": "Date 02/10/24"
+  },
+  "total": {
+    "value": 2328,
+    "confidence": 0.85,
+    "source": "Please pay £2,328.00"
+  },
+  "line_items": [
+    {
+      "description": "Grounds maintenance - Oct",
+      "confidence": 0.85,
+      "amount": 1450,
+      "quantity": 1,
+      "source": "Grounds maintenance - Oct 1 1,450.00 20% 1,450.00",
+      "tax_rate": 20,
+      "unit_price": 1450
+    },
+    {
+      "description": "Leaf clearance, Memorial Park",
+      "confidence": 0.85,
+      "amount": 345,
+      "quantity": 1,
+      "source": "Leaf clearance, Memorial Park 1 345.00 20% 345.00",
+      "tax_rate": 20,
+      "unit_price": 345
+    },
+    {
+      "description": "Green waste disposal",
+      "confidence": 0.85,
+      "amount": 145,
+      "quantity": 2,
+      "source": "Green waste disposal 2 145.00 20% 145.00",
+      "tax_rate": 20,
+      "unit_price": 145
+    }
+  ],
+  "flags": [
+    {
+      "type": "low_quality_scan",
+      "note": "Document image is very blurry and low resolution"
+    }
+  ],
+  "amount_paid": {
+    "value": null,
+    "confidence": 1,
+    "source": null
+  },
+  "balance_due": {
+    "value": null,
+    "confidence": 1,
+    "source": null
+  },
+  "bank_account_name": {
+    "value": null,
+    "confidence": 1,
+    "source": null
+  },
+  "bank_account_number": {
+    "value": null,
+    "confidence": 1,
+    "source": null
+  },
+  "bank_iban": {
+    "value": null,
+    "confidence": 1,
+    "source": null
+  },
+  "bank_routing_code": {
+    "value": null,
+    "confidence": 1,
+    "source": null
+  },
+  "bank_swift": {
+    "value": null,
+    "confidence": 1,
+    "source": null
+  },
+  "bill_to_address": {
+    "value": "Parks Department",
+    "confidence": 0.7,
+    "source": "Parks Department"
+  },
+  "bill_to_name": {
+    "value": "Riverside City Council",
+    "confidence": 0.85,
+    "source": "Riverside City Council"
+  },
+  "bill_to_tax_id": {
+    "value": null,
+    "confidence": 1,
+    "source": null
+  },
+  "currency": {
+    "value": "GBP",
+    "confidence": 0.9,
+    "source": "£2,328.00"
+  },
+  "discount": {
+    "value": null,
+    "confidence": 1,
+    "source": null
+  },
+  "due_date": {
+    "value": null,
+    "confidence": 1,
+    "source": null
+  },
+  "payment_terms": {
+    "value": null,
+    "confidence": 1,
+    "source": null
+  },
+  "po_number": {
+    "value": null,
+    "confidence": 1,
+    "source": null
+  },
+  "shipping": {
+    "value": null,
+    "confidence": 1,
+    "source": null
+  },
+  "subtotal": {
+    "value": 1940,
+    "confidence": 0.85,
+    "source": "Sub total 1,940.00"
+  },
+  "tax_lines": [
+    {
+      "label": "VAT",
+      "confidence": 0.85,
+      "amount": 388,
+      "rate": null
+    }
+  ],
+  "tax_total": {
+    "value": 388,
+    "confidence": 0.85,
+    "source": "VAT 388.00"
+  },
+  "vendor_address": {
+    "value": "Oakfield Farm, Riverton RFY 4QT",
+    "confidence": 0.65,
+    "source": "Oakfield Farm, Riverton RFY 4QT"
+  },
+  "vendor_email": {
+    "value": null,
+    "confidence": 1,
+    "source": null
+  },
+  "vendor_phone": {
+    "value": "01432 969 125",
+    "confidence": 0.75,
+    "source": "Tel 01432 969 125"
+  },
+  "vendor_tax_id": {
+    "value": null,
+    "confidence": 1,
+    "source": null
+  }
+}

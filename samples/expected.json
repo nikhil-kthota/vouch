@@ -1,0 +1,183 @@
+{
+  "01-uk-clean.pdf": {
+    "region": "UK",
+    "order": 1,
+    "vendor": "Northgate Stationery Ltd",
+    "invoiceNumber": "NS-1042",
+    "invoiceDate": "2026-11-20",
+    "dueDate": "2026-12-20",
+    "subtotal": 454.7,
+    "tax": 90.94,
+    "total": 545.64,
+    "lines": 4,
+    "expectedVerdict": "ready",
+    "why": "All arithmetic and VAT correct, valid VAT number, first invoice from vendor."
+  },
+  "02-uk-duplicate-reminder.pdf": {
+    "region": "UK",
+    "order": 2,
+    "vendor": "NORTHGATE STATIONERY LIMITED",
+    "invoiceNumber": "NS/1042",
+    "invoiceDate": "2026-11-20",
+    "subtotal": 454.7,
+    "tax": 90.94,
+    "total": 545.64,
+    "lines": 4,
+    "expectedVerdict": "blocked",
+    "expectedChecks": [
+      "dup.exact"
+    ],
+    "why": "Same vendor (Ltd vs LIMITED) and same invoice number (NS-1042 vs NS/1042). Upload after #1."
+  },
+  "03-uk-scan-bad-maths.jpg": {
+    "region": "UK",
+    "order": 3,
+    "vendor": "Fenwick Facilities Management Ltd",
+    "invoiceNumber": "FFM-20931",
+    "invoiceDate": "2026-11-02",
+    "dueDate": "2026-12-02",
+    "subtotal": 1810.0,
+    "tax": 362.0,
+    "total": 2172.0,
+    "lines": 4,
+    "linesSum": 1180.0,
+    "expectedVerdict": "blocked",
+    "expectedChecks": [
+      "math.subtotal"
+    ],
+    "why": "Supplier error: transposed digits in the subtotal (1180 to 1810), carried into VAT and total. Overcharge of £756."
+  },
+  "04-us-ambiguous-dates.pdf": {
+    "region": "US",
+    "order": 4,
+    "vendor": "Lakeside Janitorial LLC",
+    "invoiceNumber": "5531",
+    "invoiceDate": "2026-03-04",
+    "dueDate": "2026-04-03",
+    "subtotal": 4487.5,
+    "tax": 370.22,
+    "total": 4857.72,
+    "lines": 3,
+    "expectedVerdict": "review",
+    "expectedChecks": [
+      "dates (ambiguous)"
+    ],
+    "why": "Both dates are numeric with day and month <= 12, so each could be read two ways. In US mode it is March 4 / April 3 (consistent with Net 30)."
+  },
+  "05-us-handwritten-total.jpg": {
+    "region": "US",
+    "order": 5,
+    "vendor": "Ridgeway Auto Parts Inc",
+    "invoiceNumber": "RAP-60714",
+    "invoiceDate": "2026-11-12",
+    "dueDate": "2026-12-12",
+    "subtotal": 1204.2,
+    "tax": 87.3,
+    "total": 1291.5,
+    "handwrittenTotal": 1441.5,
+    "lines": 4,
+    "expectedVerdict": "blocked",
+    "expectedChecks": [
+      "doc.flag.handwritten_changes",
+      "math.total (if handwritten value read)"
+    ],
+    "why": "A $150 'rush fee' added by hand without a line item. Either value can be read; the handwriting flag must appear, and if the handwritten total is read the maths fails."
+  },
+  "06-in-gst-clean.pdf": {
+    "region": "IN",
+    "order": 6,
+    "vendor": "Shree Ganesh Traders Pvt Ltd",
+    "invoiceNumber": "SGT/26-27/0091",
+    "invoiceDate": "2026-11-15",
+    "dueDate": "2026-12-15",
+    "subtotal": 171900.0,
+    "tax": 30942.0,
+    "total": 202842.0,
+    "lines": 3,
+    "expectedVerdict": "ready",
+    "why": "Valid GSTIN checksums; same state code (27) for supplier and buyer, so CGST+SGST is correct. ₹1,71,900.00 + 18% = ₹2,02,842.00, under the ₹5,00,000 limit."
+  },
+  "07-in-igst-wrong.pdf": {
+    "region": "IN",
+    "order": 7,
+    "vendor": "Konkan Office Systems Pvt Ltd",
+    "invoiceNumber": "KOS/1187",
+    "invoiceDate": "2026-11-21",
+    "dueDate": "2026-12-21",
+    "subtotal": 109400.0,
+    "tax": 19692.0,
+    "total": 129092.0,
+    "lines": 2,
+    "expectedVerdict": "review",
+    "expectedChecks": [
+      "tax.id (bad checksum)",
+      "tax.gst.place"
+    ],
+    "why": "GSTIN check character is wrong (should end Z2), and IGST is charged although both GSTINs start 27 (Maharashtra), so CGST + SGST was due. Both must be flagged."
+  },
+  "08-uk-bank-changed.pdf": {
+    "region": "UK",
+    "order": 8,
+    "vendor": "Northgate Stationery Ltd",
+    "invoiceNumber": "NS-1101",
+    "invoiceDate": "2026-11-28",
+    "subtotal": 229.0,
+    "tax": 45.8,
+    "total": 274.8,
+    "lines": 2,
+    "expectedVerdict": "blocked",
+    "expectedChecks": [
+      "fraud.bank"
+    ],
+    "why": "Classic payment-diversion pattern. Upload after #1 so the original account is on record."
+  },
+  "09-uk-credit-note.pdf": {
+    "region": "UK",
+    "order": 9,
+    "vendor": "Northgate Stationery Ltd",
+    "invoiceNumber": "CN-0217",
+    "invoiceDate": "2026-11-25",
+    "subtotal": -62.25,
+    "tax": -12.45,
+    "total": -74.7,
+    "lines": 1,
+    "expectedVerdict": "blocked",
+    "expectedChecks": [
+      "doc.type",
+      "math.nonpositive"
+    ],
+    "why": "Document type must be detected as credit_note; total is negative."
+  },
+  "10-uk-multipage-mixed-vat.pdf": {
+    "region": "UK",
+    "order": 10,
+    "vendor": "Brightwater Catering Ltd",
+    "invoiceNumber": "BWC-2026-1189",
+    "invoiceDate": "2026-11-30",
+    "dueDate": "2026-12-30",
+    "subtotal": 832.0,
+    "tax": 70.13,
+    "total": 902.13,
+    "lines": 27,
+    "expectedVerdict": "ready",
+    "why": "Long invoice across pages with two VAT rates; tests that every line is read and VAT is computed only on standard-rated lines."
+  },
+  "11-uk-faded-fax-no-number.jpg": {
+    "region": "UK",
+    "order": 11,
+    "vendor": "Oakfield Grounds & Gardens",
+    "invoiceNumber": null,
+    "invoiceDate": "2026-10-31",
+    "subtotal": 1940.0,
+    "tax": 388.0,
+    "total": 2328.0,
+    "lines": 3,
+    "expectedVerdict": "review",
+    "expectedChecks": [
+      "fields.required (invoice number)",
+      "tax.id (VAT without number)",
+      "dates (ambiguous? no: 31 > 12)"
+    ],
+    "why": "Missing invoice number weakens duplicate detection; VAT charged with no VAT number shown."
+  }
+}

@@ -1,0 +1,180 @@
+{
+  "document_type": "invoice",
+  "vendor_name": {
+    "value": "Fenwick Facilities Management Ltd",
+    "confidence": 0.98,
+    "source": "Fenwick Facilities Management Ltd"
+  },
+  "invoice_number": {
+    "value": "FFM-20931",
+    "confidence": 0.98,
+    "source": "Invoice FFM-20931"
+  },
+  "invoice_date": {
+    "value": "02 Nov 2026",
+    "confidence": 0.98,
+    "source": "Date 02 Nov 2026"
+  },
+  "total": {
+    "value": 2172,
+    "confidence": 0.98,
+    "source": "TOTAL £2,172.00"
+  },
+  "line_items": [
+    {
+      "description": "Planned maintenance: HVAC, Oct",
+      "confidence": 0.98,
+      "amount": 640,
+      "quantity": 1,
+      "source": "Planned maintenance: HVAC, Oct 1 £640.00 20% £640.00",
+      "tax_rate": 20,
+      "unit_price": 640
+    },
+    {
+      "description": "Reactive call-out (2 hrs)",
+      "confidence": 0.98,
+      "amount": 170,
+      "quantity": 2,
+      "source": "Reactive call-out (2 hrs) 2 £85.00 20% £170.00",
+      "tax_rate": 20,
+      "unit_price": 85
+    },
+    {
+      "description": "Replacement filters",
+      "confidence": 0.98,
+      "amount": 129,
+      "quantity": 6,
+      "source": "Replacement filters 6 £21.50 20% £129.00",
+      "tax_rate": 20,
+      "unit_price": 21.5
+    },
+    {
+      "description": "Parts and consumables",
+      "confidence": 0.98,
+      "amount": 241,
+      "quantity": 1,
+      "source": "Parts and consumables 1 £241.00 20% £241.00",
+      "tax_rate": 20,
+      "unit_price": 241
+    }
+  ],
+  "flags": [],
+  "amount_paid": {
+    "value": null,
+    "confidence": 1,
+    "source": null
+  },
+  "balance_due": {
+    "value": null,
+    "confidence": 1,
+    "source": null
+  },
+  "bank_account_name": {
+    "value": null,
+    "confidence": 1,
+    "source": null
+  },
+  "bank_account_number": {
+    "value": "91827364",
+    "confidence": 0.98,
+    "source": "Acc 91827364"
+  },
+  "bank_iban": {
+    "value": null,
+    "confidence": 1,
+    "source": null
+  },
+  "bank_routing_code": {
+    "value": "40-11-62",
+    "confidence": 0.98,
+    "source": "Sort code 40-11-62"
+  },
+  "bank_swift": {
+    "value": null,
+    "confidence": 1,
+    "source": null
+  },
+  "bill_to_address": {
+    "value": "Finance Department, Accounts Payable, 1 Civic Square, Riverside RV1 2CC",
+    "confidence": 0.95,
+    "source": "Finance Department, Accounts Payable 1 Civic Square, Riverside RV1 2CC"
+  },
+  "bill_to_name": {
+    "value": "Riverside City Council",
+    "confidence": 0.98,
+    "source": "Riverside City Council"
+  },
+  "bill_to_tax_id": {
+    "value": null,
+    "confidence": 1,
+    "source": null
+  },
+  "currency": {
+    "value": "GBP",
+    "confidence": 0.95,
+    "source": "£2,172.00"
+  },
+  "discount": {
+    "value": null,
+    "confidence": 1,
+    "source": null
+  },
+  "due_date": {
+    "value": "02 Dec 2026",
+    "confidence": 0.98,
+    "source": "Payment due 02 Dec 2026"
+  },
+  "payment_terms": {
+    "value": null,
+    "confidence": 1,
+    "source": null
+  },
+  "po_number": {
+    "value": null,
+    "confidence": 1,
+    "source": null
+  },
+  "shipping": {
+    "value": null,
+    "confidence": 1,
+    "source": null
+  },
+  "subtotal": {
+    "value": 1810,
+    "confidence": 0.98,
+    "source": "Net £1,810.00"
+  },
+  "tax_lines": [
+    {
+      "label": "VAT 20%",
+      "confidence": 0.98,
+      "amount": 362,
+      "rate": 20
+    }
+  ],
+  "tax_total": {
+    "value": 362,
+    "confidence": 0.98,
+    "source": "VAT 20% £362.00"
+  },
+  "vendor_address": {
+    "value": "Unit 4, Harbour Trading Estate, Hull HU9 1PL",
+    "confidence": 0.98,
+    "source": "Unit 4, Harbour Trading Estate, Hull HU9 1PL"
+  },
+  "vendor_email": {
+    "value": null,
+    "confidence": 1,
+    "source": null
+  },
+  "vendor_phone": {
+    "value": "01482 000 111",
+    "confidence": 0.98,
+    "source": "Tel 01482 000 111"
+  },
+  "vendor_tax_id": {
+    "value": "GB 123 4567 82",
+    "confidence": 0.98,
+    "source": "VAT No. GB 123 4567 82"
+  }
+}

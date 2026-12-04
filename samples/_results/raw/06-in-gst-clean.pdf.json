@@ -1,0 +1,177 @@
+{
+  "document_type": "invoice",
+  "vendor_name": {
+    "value": "Shree Ganesh Traders Pvt Ltd",
+    "confidence": 0.99,
+    "source": "Shree Ganesh Traders Pvt Ltd"
+  },
+  "invoice_number": {
+    "value": "SGT/26-27/0091",
+    "confidence": 0.99,
+    "source": "Invoice No. SGT/26-27/0091"
+  },
+  "invoice_date": {
+    "value": "15-11-2026",
+    "confidence": 0.99,
+    "source": "Invoice Date 15-11-2026"
+  },
+  "total": {
+    "value": 202842,
+    "confidence": 0.99,
+    "source": "Grand total ₹2,02,842.00"
+  },
+  "line_items": [
+    {
+      "description": "Ergonomic office chair (Model EC-21)",
+      "confidence": 0.99,
+      "amount": 82200,
+      "quantity": 12,
+      "source": "Ergonomic office chair (Model EC-21) 12 ₹6,850.00 18% ₹82,200.00",
+      "tax_rate": 18,
+      "unit_price": 6850
+    },
+    {
+      "description": "Height-adjustable desk 1400mm",
+      "confidence": 0.99,
+      "amount": 85200,
+      "quantity": 6,
+      "source": "Height-adjustable desk 1400mm 6 ₹14,200.00 18% ₹85,200.00",
+      "tax_rate": 18,
+      "unit_price": 14200
+    },
+    {
+      "description": "Installation & assembly",
+      "confidence": 0.99,
+      "amount": 4500,
+      "quantity": 1,
+      "source": "Installation & assembly 1 ₹4,500.00 18% ₹4,500.00",
+      "tax_rate": 18,
+      "unit_price": 4500
+    }
+  ],
+  "flags": [],
+  "amount_paid": {
+    "value": null,
+    "confidence": 1,
+    "source": null
+  },
+  "balance_due": {
+    "value": null,
+    "confidence": 1,
+    "source": null
+  },
+  "bank_account_name": {
+    "value": null,
+    "confidence": 1,
+    "source": null
+  },
+  "bank_account_number": {
+    "value": "60311928374",
+    "confidence": 0.99,
+    "source": "A/c No: 60311928374"
+  },
+  "bank_iban": {
+    "value": null,
+    "confidence": 1,
+    "source": null
+  },
+  "bank_routing_code": {
+    "value": "MAHB0000123",
+    "confidence": 0.99,
+    "source": "IFSC: MAHB0000123"
+  },
+  "bank_swift": {
+    "value": null,
+    "confidence": 1,
+    "source": null
+  },
+  "bill_to_address": {
+    "value": "Accounts Department, Shivaji Nagar, Pune 411005",
+    "confidence": 0.99,
+    "source": "Accounts Department, Shivaji Nagar, Pune 411005"
+  },
+  "bill_to_name": {
+    "value": "Riverside Municipal Corporation",
+    "confidence": 0.99,
+    "source": "Riverside Municipal Corporation"
+  },
+  "bill_to_tax_id": {
+    "value": "27AAACR5055K1Z7",
+    "confidence": 0.99,
+    "source": "GSTIN: 27AAACR5055K1Z7"
+  },
+  "currency": {
+    "value": "INR",
+    "confidence": 0.9,
+    "source": "₹2,02,842.00"
+  },
+  "discount": {
+    "value": null,
+    "confidence": 1,
+    "source": null
+  },
+  "due_date": {
+    "value": "15-12-2026",
+    "confidence": 0.99,
+    "source": "Due Date 15-12-2026"
+  },
+  "payment_terms": {
+    "value": "Payment within 30 days of invoice date",
+    "confidence": 0.99,
+    "source": "Payment within 30 days of invoice date"
+  },
+  "po_number": {
+    "value": null,
+    "confidence": 1,
+    "source": null
+  },
+  "shipping": {
+    "value": null,
+    "confidence": 1,
+    "source": null
+  },
+  "subtotal": {
+    "value": 171900,
+    "confidence": 0.99,
+    "source": "Taxable value ₹1,71,900.00"
+  },
+  "tax_lines": [
+    {
+      "label": "CGST @ 9%",
+      "confidence": 0.99,
+      "amount": 15471,
+      "rate": 9
+    },
+    {
+      "label": "SGST @ 9%",
+      "confidence": 0.99,
+      "amount": 15471,
+      "rate": 9
+    }
+  ],
+  "tax_total": {
+    "value": null,
+    "confidence": 1,
+    "source": null
+  },
+  "vendor_address": {
+    "value": "Plot 18, MIDC Bhosari, Pune, Maharashtra 411026",
+    "confidence": 0.99,
+    "source": "Plot 18, MIDC Bhosari, Pune, Maharashtra 411026"
+  },
+  "vendor_email": {
+    "value": "sales@shreeganesh-traders.example",
+    "confidence": 0.99,
+    "source": "sales@shreeganesh-traders.example"
+  },
+  "vendor_phone": {
+    "value": null,
+    "confidence": 1,
+    "source": null
+  },
+  "vendor_tax_id": {
+    "value": "27AAPFU0939F1ZV",
+    "confidence": 0.99,
+    "source": "GSTIN: 27AAPFU0939F1ZV"
+  }
+}
