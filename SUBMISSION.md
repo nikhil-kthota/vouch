@@ -2,8 +2,8 @@
 
 Ready to paste into the form. Fill in the bracketed items before submitting.
 
-**GitHub repo:** [add link]
-**Live link:** [add Vercel link]
+**GitHub repo:** https://github.com/nikhil-kthota/vouch
+**Live link:** https://vouch412.vercel.app
 
 ## Summary
 

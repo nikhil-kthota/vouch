@@ -187,7 +187,7 @@ function Sidebar({ active, progress }) {
           <div className="flex justify-between label mb-2"><span>Read</span><span className="num"><Percent progress={progress} />%</span></div>
           <div className="h-[3px] bg-mist"><motion.div className="h-full bg-grape origin-left" style={{ scaleX: progress }} /></div>
         </div>
-        <a href="https://github.com" className="btn btn-secondary w-full">Source on GitHub <ArrowUpRight size={15} /></a>
+        <a href="https://github.com/nikhil-kthota/vouch" target="_blank" rel="noreferrer" className="btn btn-secondary w-full">Source on GitHub <ArrowUpRight size={15} /></a>
       </div>
     </aside>
   );
