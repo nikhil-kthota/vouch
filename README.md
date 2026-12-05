@@ -3,7 +3,7 @@
 **Vouch** reads a supplier invoice with AI, re-checks everything it read with plain rules, and tells a clerk in one word whether it is safe to pay: **Ready**, **Needs review** or **Do not pay**, with the reasons beside the fields.
 
 - Live app: https://vouch412.vercel.app
-- Demo video: [add link]
+- Demo video: [docs/vouch-demo.mp4](docs/vouch-demo.mp4) (2 min 21 s, no audio, captioned)
 - Supporting docs: [Questions & Assumptions](QUESTIONS_AND_ASSUMPTIONS.md) · [Verification log](VERIFICATION_LOG.md) · [Submission form answers](SUBMISSION.md)
 
 ---
@@ -162,4 +162,4 @@ What it got wrong, briefly: the AI misread a faded date (31/10/26 as 02/10/24) a
 ## Demo link
 
 - Live: https://vouch412.vercel.app
-- Video walkthrough: [add link]
+- Video walkthrough: [docs/vouch-demo.mp4](docs/vouch-demo.mp4) (2 min 21 s, no audio, captioned)

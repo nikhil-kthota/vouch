@@ -4,6 +4,7 @@ Ready to paste into the form. Fill in the bracketed items before submitting.
 
 **GitHub repo:** https://github.com/nikhil-kthota/vouch
 **Live link:** https://vouch412.vercel.app
+**Demo video:** https://github.com/nikhil-kthota/vouch/blob/main/docs/vouch-demo.mp4 (2 min 21 s, no audio, captioned)
 
 ## Summary
 
