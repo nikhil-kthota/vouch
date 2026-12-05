@@ -1,4 +1,4 @@
-# The Invoice That Almost Got Paid: [Your name]
+# The Invoice That Almost Got Paid: Nikhil Karthikeya Thota
 
 **Vouch** reads a supplier invoice with AI, re-checks everything it read with plain rules, and tells a clerk in one word whether it is safe to pay: **Ready**, **Needs review** or **Do not pay**, with the reasons beside the fields.
 
