@@ -4,7 +4,7 @@
 
 - Live app: https://vouch412.vercel.app
 - Demo video: [docs/vouch-demo.mp4](docs/vouch-demo.mp4) (2 min 21 s, no audio, captioned)
-- Supporting docs: [Questions & Assumptions](QUESTIONS_AND_ASSUMPTIONS.md) · [Verification log](VERIFICATION_LOG.md) · [Submission form answers](SUBMISSION.md)
+- Supporting docs: [Questions & Assumptions](QUESTIONS_AND_ASSUMPTIONS.md) · [Verification log](VERIFICATION_LOG.md)
 
 ---
 
