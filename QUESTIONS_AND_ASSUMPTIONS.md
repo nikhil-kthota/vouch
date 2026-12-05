@@ -63,7 +63,7 @@ The brief came without anyone from the accounts team to talk to. This note lists
 | A date like 03/04/2026 must never be guessed silently | One of the classic retyping errors | The reader returns the raw printed text; code parses it by region and flags both readings when day and month are both ≤ 12 |
 | The AI will sometimes be wrong | Vision models misread blurred or handwritten figures | It never decides. Every figure is re-added by code; low-confidence key fields are flagged; the clerk can correct any field |
 | A free-tier AI key is fine for a prototype | Cost and speed | Not fine for real documents: free-tier terms allow the provider to use inputs to improve its products. Production needs a paid / enterprise tier and a DPIA |
-| History may be temporary on the free hosting | Vercel functions have no disk | With Turso configured history is persistent; without it the app shows a banner that duplicate detection resets on restart |
+| History needs a hosted database on the free hosting | Vercel functions have no shared disk | The live app uses Turso (free tier), so history and duplicate detection persist; without it the app shows a banner warning that history is temporary |
 | Default thresholds are reasonable starting points | No team data to tune them | Confidence (0.8), duplicate window (45 days), stale age (365 days) and approval limits are all editable in Settings |
 
 ## Questions still to ask
